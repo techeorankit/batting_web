@@ -1,0 +1,26 @@
+{
+  "nav": {
+    "discover": "Discover",
+    "messages": "Messages",
+    "randomMatch": "Random Match",
+    "wallet": "Wallet",
+    "vip": "VIP",
+    "dailyCheckIn": "Daily Check-in",
+    "home": "Home",
+    "match": "Match",
+    "checkIn": "Check-in",
+    "profile": "Profile",
+    "login": "Login"
+  },
+  "navbar": {
+    "searchPlaceholder": "Search hosts...",
+    "notifications": "Notifications",
+    "viewAllNotifications": "View all notifications",
+    "becomeVip": "Become VIP",
+    "vipCta": "Get exclusive perks and discounts",
+    "buyNow": "Buy Now"
+  },
+  "common": {
+    "loading": "Loading..."
+  }
+}

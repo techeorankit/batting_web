@@ -1,0 +1,26 @@
+{
+  "nav": {
+    "discover": "استكشف",
+    "messages": "الرسائل",
+    "randomMatch": "تطابق عشوائي",
+    "wallet": "المحفظة",
+    "vip": "VIP",
+    "dailyCheckIn": "تسجيل الوصول اليومي",
+    "home": "الرئيسية",
+    "match": "تطابق",
+    "checkIn": "تسجيل الوصول",
+    "profile": "الملف الشخصي",
+    "login": "تسجيل الدخول"
+  },
+  "navbar": {
+    "searchPlaceholder": "البحث عن المضيفين...",
+    "notifications": "الإشعارات",
+    "viewAllNotifications": "عرض كل الإشعارات",
+    "becomeVip": "كن VIP",
+    "vipCta": "احصل على مزايا وخصومات حصرية",
+    "buyNow": "اشتري الآن"
+  },
+  "common": {
+    "loading": "جاري التحميل..."
+  }
+}

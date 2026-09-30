@@ -1,0 +1,27 @@
+<svg width={width} height={height} viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <g clip-path="url(#clip0_40_349)">
+        <path d="M4.99983 9.28554C7.36676 9.28554 9.28554 7.36676 9.28554 4.99983C9.28554 2.63289 7.36676 0.714111 4.99983 0.714111C2.63289 0.714111 0.714111 2.63289 0.714111 4.99983C0.714111 7.36676 2.63289 9.28554 4.99983 9.28554Z" fill="url(#paint0_linear_40_349)" />
+        <path d="M4.9999 8.12284C6.72424 8.12284 8.12211 6.72498 8.12211 5.00063C8.12211 3.27628 6.72424 1.87842 4.9999 1.87842C3.27555 1.87842 1.87769 3.27628 1.87769 5.00063C1.87769 6.72498 3.27555 8.12284 4.9999 8.12284Z" fill="url(#paint1_linear_40_349)" />
+        <path d="M5.39486 3.40852L5.75814 4.1016L6.52991 4.23218C6.88482 4.29245 7.02544 4.72604 6.77433 4.98385L6.22689 5.543L6.34073 6.31644C6.39263 6.67303 6.02433 6.94088 5.70122 6.78184L4.99977 6.4353L4.29832 6.78184C3.97522 6.94088 3.60692 6.67303 3.65881 6.31644L3.77265 5.543L3.22522 4.98385C2.9741 4.72604 3.11473 4.29245 3.46964 4.23218L4.2414 4.1016L4.60468 3.40852C4.7721 3.08876 5.22745 3.08876 5.39486 3.40852Z" fill="url(#paint2_linear_40_349)" />
+      </g>
+      <defs>
+        <linearGradient id="paint0_linear_40_349" x1="4.99983" y1="9.28554" x2="4.99983" y2="0.714111" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#FF9900" />
+          <stop offset="0.11" stop-color="#FFA200" />
+          <stop offset="0.37" stop-color="#FFB300" />
+          <stop offset="0.65" stop-color="#FFBD00" />
+          <stop offset="1" stop-color="#FFC100" />
+        </linearGradient>
+        <linearGradient id="paint1_linear_40_349" x1="4.9999" y1="8.12301" x2="4.9999" y2="1.87825" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#FFE187" />
+          <stop offset="1" stop-color="#FFF8E0" />
+        </linearGradient>
+        <linearGradient id="paint2_linear_40_349" x1="4.99974" y1="6.82889" x2="4.99974" y2="3.16895" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#FD7600" />
+          <stop offset="0.71" stop-color="#FDBF30" />
+        </linearGradient>
+        <clipPath id="clip0_40_349">
+          <rect width="10" height="10" fill="white" />
+        </clipPath>
+      </defs>
+    </svg>
