@@ -57,7 +57,7 @@ export const viewport = {
   initialScale: 1,
   maximumScale: 1,
   viewportFit: 'cover',
-  themeColor: '#1a0033',
+  themeColor: process.env.NEXT_PUBLIC_THEME_COLOR || '#1a0033',
   colorScheme: 'dark',
 };
 
@@ -67,7 +67,7 @@ export default async function RootLayout({ children }) {
   const dir = isRtl(locale) ? 'rtl' : 'ltr';
 
   return (
-    <html lang={locale} dir={dir}>
+    <html lang={locale} dir={dir} data-brand={process.env.NEXT_PUBLIC_BRAND || undefined}>
       <body className={`${inter.variable} font-sans antialiased`}>
         <Providers>
           <NextIntlClientProvider messages={messages} locale={locale}>

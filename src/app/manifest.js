@@ -8,8 +8,8 @@ export default function manifest() {
     scope: '/',
     display: 'standalone',
     orientation: 'portrait',
-    theme_color: '#1a0033',
-    background_color: '#1a0033',
+    theme_color: process.env.NEXT_PUBLIC_THEME_COLOR || '#1a0033',
+    background_color: process.env.NEXT_PUBLIC_THEME_COLOR || '#1a0033',
     icons: [
       { src: '/icons/icon-72.png', sizes: '72x72', type: 'image/png' },
       { src: '/icons/icon-96.png', sizes: '96x96', type: 'image/png' },

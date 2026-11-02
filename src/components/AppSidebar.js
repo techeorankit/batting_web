@@ -1,12 +1,14 @@
 'use client';
 
 import { Home, MessageCircle, Shuffle, Wallet, Crown, Calendar, User, ArrowDownToLine } from 'lucide-react';
+import Image from 'next/image';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useDispatch, useSelector } from 'react-redux';
 import { openLoginModal } from '@/store/slices/uiSlice';
 import { cn } from '@/lib/utils';
 import { useT } from '@/lib/translate';
+import { projectName } from '@/util/config';
 
 // Merged: reference (Discover, Messages, Random Match, Wallet, VIP, Daily Check-in) + existing (Chat → /chat, Profile in Navbar)
 const menuItems = [
@@ -71,6 +73,9 @@ export default function AppSidebar() {
     <>
       {/* Desktop Sidebar */}
       <aside className="hidden lg:flex flex-col w-64 border-r glass border-card-border h-full">
+        <Link href="/" className="flex justify-center px-4 pt-5 pb-1 shrink-0">
+          <Image src="/logo/guturgu-logo.png" alt={projectName || 'Logo'} width={640} height={552} priority className="w-36 h-auto" />
+        </Link>
         <nav className="flex-1 p-4 space-y-1 overflow-y-auto">
           {desktopItems.map((item) => {
             const active = isActive(pathname, item.path);

@@ -186,7 +186,7 @@ export default function AppNavbar() {
       <div className="px-4 md:px-6 h-[56px] md:h-[60px] flex items-center justify-between gap-4">
         <Link href="/" className="flex items-center gap-2.5 shrink-0">
           <div className="w-8 h-8 md:w-9 md:h-9  rounded-xl flex items-center justify-center">
-            <ImageWithFallback src="/icons/icon-72.png" alt={projectName} width={40} height={40} className="rounded-2xl w-full h-full object-cover" />
+            <ImageWithFallback src="/logo/guturgu-emblem.png" alt={projectName} width={80} height={80} className="w-full h-full object-contain" />
           </div>
           <span className="text-base md:text-lg font-bold hidden sm:inline text-white">{projectName}</span>
         </Link>

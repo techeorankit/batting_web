@@ -495,3 +495,13 @@ body {
     font-size: 0.95rem;
   }
 }
+/* Dream Live brand (only on builds with NEXT_PUBLIC_BRAND=dreamlive): pink → purple like the logo */
+html[data-brand="dreamlive"] {
+  --project-background: #180241;
+  --project-purple-from: #ff3d8b;
+  --project-purple-to: #a855f7;
+  --purple-primary-from: #ff3d8b;
+  --color-purple-primary-from: #ff3d8b;
+  --gradient-primary: linear-gradient(135deg, #ff3d8b, #a855f7);
+  --shadow-glow: 0 10px 40px -10px rgba(255, 61, 139, 0.45);
+}
