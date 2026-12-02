@@ -100,6 +100,7 @@ export default function AppSidebar() {
           })}
         </nav>
 
+        <div className="px-4 pb-3 flex flex-wrap gap-x-3 gap-y-1 text-xs text-white/70"><Link href="/privacy-policy">Privacy</Link><Link href="/terms-of-use">Terms</Link><Link href="/delete-account">Delete account</Link></div>
         {/* Bottom Promo / VIP Badge */}
         {!isHostUser && <div className="p-4">
           {isVipUser ? (

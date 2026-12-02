@@ -1,49 +1,14 @@
-'use client';
+﻿import LegalLayout from '@/components/LegalLayout';
 
-import { useSelector } from 'react-redux';
-import { PolicyPageContent } from '@/components/PolicyPageContent';
-import { useT } from '@/lib/translate';
-
+export const metadata = { title: 'Privacy Policy | Dream Live', description: 'How Dream Live handles account and app data.' };
 export default function PrivacyPolicyPage() {
-  const t = useT();
-  const systemConfiguration = useSelector((s) => s.settings.systemConfiguration);
-  const loading = useSelector((s) => s.settings.systemConfigurationLoading);
-  const error = useSelector((s) => s.settings.systemConfigurationError);
-  const html = systemConfiguration?.privacyPolicyLink ?? '';
-
-  if (loading) {
-    return (
-      <div className="flex min-h-[40vh] items-center justify-center px-4">
-        <div className="flex flex-col items-center gap-3">
-          <div className="h-10 w-10 border-4 border-[#6b46c1]/10 border-t-[#6b46c1] rounded-full animate-spin" />
-          <p className="text-sm text-foreground-secondary">{t('loading')}</p>
-        </div>
-      </div>
-    );
-  }
-
-  if (error && !html) {
-    return (
-      <div className="max-w-[1240px] mx-auto px-4 py-8">
-        <p className="text-center text-foreground-secondary">{error}</p>
-      </div>
-    );
-  }
-
-  if (!html) {
-    return (
-      <div className="max-w-[1240px] mx-auto px-4 py-8">
-        <p className="text-center text-foreground-secondary">{t('privacy_policy_is_not_available_right_now')}</p>
-      </div>
-    );
-  }
-
-  return (
-    <PolicyPageContent
-      title={t('privacy_policy')}
-      subtitle={t('your_privacy_matters')}
-      html={html}
-      icon="shield"
-    />
-  );
+  return <LegalLayout title="Privacy Policy">
+    <p>This policy explains how Dream Live handles information when you use the Dream Live app and website. For privacy questions, contact <a className="underline" href="mailto:dreamlivevoicechatroom@gmail.com">dreamlivevoicechatroom@gmail.com</a>.</p>
+    <section><h2 className="text-xl font-semibold text-white">Information we process</h2><p>Depending on the features you use, this can include your account identifier, name, email, profile photo, date of birth, gender, country and profile details; messages and content you submit; live room activity, gifts, virtual balances and transaction or withdrawal records; reports and support requests; and device identifiers, IP address, notification tokens and technical logs. Camera, microphone and photos are accessed when you grant permission and use a feature requiring them.</p></section>
+    <section><h2 className="text-xl font-semibold text-white">How we use information</h2><p>We use it to provide accounts, profiles, chat and live rooms, deliver notifications, process virtual goods and withdrawal requests, respond to support, prevent abuse and fraud, secure the service, diagnose problems and comply with applicable obligations.</p></section>
+    <section><h2 className="text-xl font-semibold text-white">Sharing and service providers</h2><p>Profile details, posts, room activity and content may be visible to other users according to the feature you use. We use service providers such as Firebase for authentication and notifications and Agora for live audio and video; payment providers process relevant payment information when you choose a payment method. Providers process information under their own terms and privacy policies. Information may also be disclosed where required by law or to protect users and the service.</p></section>
+    <section><h2 className="text-xl font-semibold text-white">Security and retention</h2><p>We use access controls and encrypted connections where supported to protect data. No online service can guarantee absolute security. Account and activity information is retained while needed to operate the service and for applicable security, fraud prevention, dispute resolution and legal obligations. Some records, such as transaction or abuse records, may need to be retained after an account deletion request for those purposes.</p></section>
+    <section><h2 className="text-xl font-semibold text-white">Your choices and account deletion</h2><p>You may edit your profile and manage device permissions in your device settings. To request deletion of your account and associated data, visit our <a className="underline" href="/delete-account">account deletion page</a> or email us. We may need to verify account ownership before processing a request. Tell us if you also need access to or correction of your information.</p></section>
+    <section><h2 className="text-xl font-semibold text-white">Changes</h2><p>We may update this policy as the service changes. The current version will be available on this page.</p></section>
+  </LegalLayout>;
 }
